@@ -1,6 +1,7 @@
 1. DB 변경. 밑에 SEATS table sql 확인하세용
 
 ////////// SEATS table sql ////////////
+
 create database if not exists movie_database;
 use movie_database;
 
@@ -14,6 +15,7 @@ create table SEATS(
    primary key (M_NUM,SEAT)
 
 );
+
 //////////
 
 2. DB에 좌석이나 스케쥴 따로 insert 할 필요 없음. admin 오늘 올린것들 다 받아서 빈 db에 하나씩 넣으면 됩니다.
